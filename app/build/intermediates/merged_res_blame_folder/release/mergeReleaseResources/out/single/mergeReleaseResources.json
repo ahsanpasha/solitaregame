@@ -1,0 +1,66 @@
+[
+    {
+        "merged": "com.solitare.game.app-release-4:/drawable_bg_stat_pill.xml.flat",
+        "source": "com.solitare.game.app-main-5:/drawable/bg_stat_pill.xml"
+    },
+    {
+        "merged": "com.solitare.game.app-release-4:/drawable_bg_score_dialog.xml.flat",
+        "source": "com.solitare.game.app-main-5:/drawable/bg_score_dialog.xml"
+    },
+    {
+        "merged": "com.solitare.game.app-release-4:/drawable_bg_overlay_panel.xml.flat",
+        "source": "com.solitare.game.app-main-5:/drawable/bg_overlay_panel.xml"
+    },
+    {
+        "merged": "com.solitare.game.app-release-4:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.solitare.game.app-main-5:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.solitare.game.app-release-4:/layout_dialog_your_score.xml.flat",
+        "source": "com.solitare.game.app-main-5:/layout/dialog_your_score.xml"
+    },
+    {
+        "merged": "com.solitare.game.app-release-4:/xml_accessibility_service_config.xml.flat",
+        "source": "com.solitare.game.app-main-5:/xml/accessibility_service_config.xml"
+    },
+    {
+        "merged": "com.solitare.game.app-release-4:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.solitare.game.app-main-5:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.solitare.game.app-release-4:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.solitare.game.app-main-5:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.solitare.game.app-release-4:/drawable_ic_launcher.xml.flat",
+        "source": "com.solitare.game.app-main-5:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "com.solitare.game.app-release-4:/drawable_bg_nav_circle.xml.flat",
+        "source": "com.solitare.game.app-main-5:/drawable/bg_nav_circle.xml"
+    },
+    {
+        "merged": "com.solitare.game.app-release-4:/drawable_bg_fab_cluster.xml.flat",
+        "source": "com.solitare.game.app-main-5:/drawable/bg_fab_cluster.xml"
+    },
+    {
+        "merged": "com.solitare.game.app-release-4:/drawable_ic_launcher_round.xml.flat",
+        "source": "com.solitare.game.app-main-5:/drawable/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.solitare.game.app-release-4:/drawable_bg_status_chip.xml.flat",
+        "source": "com.solitare.game.app-main-5:/drawable/bg_status_chip.xml"
+    },
+    {
+        "merged": "com.solitare.game.app-release-4:/layout_activity_bot_setup.xml.flat",
+        "source": "com.solitare.game.app-main-5:/layout/activity_bot_setup.xml"
+    },
+    {
+        "merged": "com.solitare.game.app-release-4:/layout_activity_main.xml.flat",
+        "source": "com.solitare.game.app-main-5:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.solitare.game.app-release-4:/layout_overlay_bot_controls.xml.flat",
+        "source": "com.solitare.game.app-main-5:/layout/overlay_bot_controls.xml"
+    }
+]

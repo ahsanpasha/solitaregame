@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="card_back">#6B3FA0</color>
+    <color name="card_back_dark">#4A2A7A</color>
+    <color name="card_black">#212121</color>
+    <color name="card_face">#FFFFFF</color>
+    <color name="card_red">#E53935</color>
+    <color name="cyan_score">#00E5FF</color>
+    <color name="dialog_border">#F5F0E6</color>
+    <color name="dialog_green">#1B4D3E</color>
+    <color name="felt_green">#1B5E3A</color>
+    <color name="felt_green_dark">#0E3A24</color>
+    <color name="felt_green_light">#247A4A</color>
+    <color name="gold">#FFC107</color>
+    <color name="gold_dark">#FF9800</color>
+    <color name="nav_bar">#CC0E3A24</color>
+    <color name="nav_circle">#00897B</color>
+    <color name="nav_circle_dim">#607D8B</color>
+    <color name="overlay_scrim">#99000000</color>
+    <color name="pill_bg">#990E3A24</color>
+    <color name="slot_fill">#22000000</color>
+    <color name="slot_outline">#66A5D6A7</color>
+    <color name="status_off">#B0BEC5</color>
+    <color name="status_on">#81C784</color>
+    <color name="white">#FFFFFF</color>
+    <string name="a11y_service_description">Allows Solitare Bot to perform human-like taps and drags on Solitaire Cash after you press Start on the floating control. Does not start games by itself.</string>
+    <string name="a11y_service_label">Solitare Bot Gestures</string>
+    <string name="app_name">Solitare Bot</string>
+    <string name="auto_off">Auto OFF</string>
+    <string name="auto_on">Auto ON</string>
+    <string name="auto_start">Start</string>
+    <string name="auto_stop">Stop</string>
+    <string name="base_score">Base Score:</string>
+    <string name="board_cleared">BOARD CLEARED!</string>
+    <string name="bot_board_ready">Board ready</string>
+    <string name="bot_next_move">Next: %1$s</string>
+    <string name="bot_next_move_idle">Next: —</string>
+    <string name="bot_stopped">Stopped</string>
+    <string name="bot_submit">Submit tapped — stopped</string>
+    <string name="bot_waiting_board">Waiting for board…</string>
+    <string name="capture_channel_name">Screen capture</string>
+    <string name="capture_notification">Screen capture for board detection</string>
+    <string name="debug_off">Debug OFF</string>
+    <string name="debug_on">Debug ON</string>
+    <string name="debug_overlay">CV debug overlay</string>
+    <string name="dismiss">Close</string>
+    <string name="nav_auto">AUTO</string>
+    <string name="nav_new">NEW</string>
+    <string name="nav_settings">SPEED</string>
+    <string name="nav_undo">UNDO</string>
+    <string name="ok">OK</string>
+    <string name="overlay_channel_name">Bot overlay</string>
+    <string name="overlay_notification">Floating Start/Stop is active</string>
+    <string name="play_again">New Game</string>
+    <string name="score_label">SCORE</string>
+    <string name="setup_a11y">1. Enable Accessibility</string>
+    <string name="setup_capture">3. Allow screen capture</string>
+    <string name="setup_open_demo">Open in-app demo game</string>
+    <string name="setup_overlay">2. Allow overlay (floating Start/Stop)</string>
+    <string name="setup_start_overlay">Show floating controls</string>
+    <string name="setup_status_missing">Missing</string>
+    <string name="setup_status_ready">Ready</string>
+    <string name="setup_subtitle">External automation — Accessibility + CV + gestures</string>
+    <string name="setup_templates">4. Card templates (52 + BACK)</string>
+    <string name="setup_title">Solitaire Cash Bot</string>
+    <string name="speed_fast">Fast</string>
+    <string name="speed_normal">Normal</string>
+    <string name="speed_slow">Slow</string>
+    <string name="speed_turbo">Turbo</string>
+    <string name="stuck_message">No Moves Available</string>
+    <string name="stuck_title">No Moves Available</string>
+    <string name="time_bonus">Time Bonus:</string>
+    <string name="time_format">%1$02d:%2$02d</string>
+    <string name="time_label">TIME</string>
+    <string name="total_score">Total Score:</string>
+    <string name="you_win">You Win 🎉</string>
+    <string name="your_score">Your Score</string>
+    <style name="Theme.SolitareGame" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/gold</item>
+        <item name="colorOnPrimary">@color/felt_green_dark</item>
+        <item name="colorSecondary">@color/felt_green_light</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSurface">@color/felt_green_dark</item>
+        <item name="colorOnSurface">@color/white</item>
+        <item name="android:statusBarColor">@color/felt_green_dark</item>
+        <item name="android:navigationBarColor">@color/felt_green_dark</item>
+        <item name="android:windowBackground">@color/felt_green</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.Solitare.Dialog</item>
+    </style>
+    <style name="Theme.SolitareGame.Translucent" parent="Theme.SolitareGame">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+    <style name="ThemeOverlay.Solitare.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorPrimary">@color/gold</item>
+        <item name="colorSurface">@color/felt_green_dark</item>
+        <item name="colorOnSurface">@color/white</item>
+    </style>
+</resources>
