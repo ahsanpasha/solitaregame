@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Solitare Bot</string>
+    <string name="time_label">TIME</string>
+    <string name="score_label">SCORE</string>
+    <string name="time_format">%1$02d:%2$02d</string>
+    <string name="nav_new">NEW</string>
+    <string name="nav_auto">AUTO</string>
+    <string name="nav_settings">SPEED</string>
+    <string name="nav_undo">UNDO</string>
+    <string name="auto_start">Start</string>
+    <string name="auto_stop">Stop</string>
+    <string name="speed_slow">Slow</string>
+    <string name="speed_normal">Normal</string>
+    <string name="speed_fast">Fast</string>
+    <string name="speed_turbo">Turbo</string>
+    <string name="board_cleared">BOARD CLEARED!</string>
+    <string name="you_win">You Win 🎉</string>
+    <string name="your_score">Your Score</string>
+    <string name="base_score">Base Score:</string>
+    <string name="time_bonus">Time Bonus:</string>
+    <string name="total_score">Total Score:</string>
+    <string name="ok">OK</string>
+    <string name="stuck_title">No Moves Available</string>
+    <string name="stuck_message">No Moves Available</string>
+    <string name="play_again">New Game</string>
+    <string name="dismiss">Close</string>
+    <string name="auto_on">Auto ON</string>
+    <string name="auto_off">Auto OFF</string>
+
+    <string name="a11y_service_label">Solitare Bot Gestures</string>
+    <string name="a11y_service_description">Allows Solitare Bot to perform human-like taps and drags on Solitaire Cash after you press Start on the floating control. Does not start games by itself.</string>
+    <string name="overlay_channel_name">Bot overlay</string>
+    <string name="capture_channel_name">Screen capture</string>
+    <string name="overlay_notification">Floating Start/Stop is active</string>
+    <string name="capture_notification">Screen capture for board detection</string>
+
+    <string name="setup_title">Solitaire Cash Bot</string>
+    <string name="setup_subtitle">External automation — Accessibility + CV + gestures</string>
+    <string name="setup_a11y">1. Enable Accessibility</string>
+    <string name="setup_overlay">2. Allow overlay (floating Start/Stop)</string>
+    <string name="setup_capture">3. Allow screen capture</string>
+    <string name="setup_templates">4. Card templates (52 + BACK)</string>
+    <string name="setup_start_overlay">Show floating controls</string>
+    <string name="setup_open_demo">Open in-app demo game</string>
+    <string name="setup_status_ready">Ready</string>
+    <string name="setup_status_missing">Missing</string>
+    <string name="bot_waiting_board">Waiting for board…</string>
+    <string name="bot_board_ready">Board ready</string>
+    <string name="bot_stopped">Stopped</string>
+    <string name="bot_submit">Submit tapped — stopped</string>
+    <string name="bot_next_move_idle">Next: —</string>
+    <string name="bot_next_move">Next: %1$s</string>
+    <string name="debug_overlay">CV debug overlay</string>
+    <string name="debug_on">Debug ON</string>
+    <string name="debug_off">Debug OFF</string>
+</resources>

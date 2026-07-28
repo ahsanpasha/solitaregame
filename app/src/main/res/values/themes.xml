@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SolitareGame" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/gold</item>
+        <item name="colorOnPrimary">@color/felt_green_dark</item>
+        <item name="colorSecondary">@color/felt_green_light</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSurface">@color/felt_green_dark</item>
+        <item name="colorOnSurface">@color/white</item>
+        <item name="android:statusBarColor">@color/felt_green_dark</item>
+        <item name="android:navigationBarColor">@color/felt_green_dark</item>
+        <item name="android:windowBackground">@color/felt_green</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.Solitare.Dialog</item>
+    </style>
+
+    <style name="ThemeOverlay.Solitare.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorPrimary">@color/gold</item>
+        <item name="colorSurface">@color/felt_green_dark</item>
+        <item name="colorOnSurface">@color/white</item>
+    </style>
+
+    <style name="Theme.SolitareGame.Translucent" parent="Theme.SolitareGame">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+</resources>
