@@ -1,7 +1,0 @@
-com.solitare.game.test.app-tracing-1.2.0-0 C:\Users\User\.gradle\caches\8.13\transforms\6838a734ce050a683291fc9bdcfa0bf1\transformed\tracing-1.2.0\res
-com.solitare.game.test.app-core-1.6.1-1 C:\Users\User\.gradle\caches\8.13\transforms\81180ff85aba6d36a91f84539a7447f2\transformed\core-1.6.1\res
-com.solitare.game.test.app-androidTest-2 D:\BlockMob Project\Solitare Game\app\build\generated\res\resValues\androidTest\debug
-com.solitare.game.test.app-updated_navigation_xml-3 D:\BlockMob Project\Solitare Game\app\build\generated\updated_navigation_xml\debugAndroidTest
-com.solitare.game.test.app-mergeDebugAndroidTestResources-4 D:\BlockMob Project\Solitare Game\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
-com.solitare.game.test.app-mergeDebugAndroidTestResources-5 D:\BlockMob Project\Solitare Game\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
-com.solitare.game.test.app-debugAndroidTest-6 D:\BlockMob Project\Solitare Game\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
